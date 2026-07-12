@@ -27,9 +27,9 @@
 - **Signature effect recreated**: An interactive RGB Backlight Wave controller (animating between Flowing Neon, Breathing Amber, Frozen Ice, and Matrix Green modes) and a Web Audio API Mechanical Click synthesizer that runs in the browser without static audio files.
 
 ## Stack
-HTML5 · CSS3 · Vanilla JavaScript (ES6) · Web Audio API · GitHub Pages
+HTML5 · CSS3 · AI-assisted animations (Gemini 3.5 Flash) · GitHub Pages
 
-## 🤖 AI usage · 📚 What I learned
+## 🤖🤖 AI usage · 📚📚 What I learned
 
 ### AI Usage
 - **Antigravity AI (Gemini 3.5 Flash)** was used for brainstorming the structure, styling custom components, generating high-quality hero mockups, and streamlining standard boilerplate configurations.
@@ -41,16 +41,15 @@ HTML5 · CSS3 · Vanilla JavaScript (ES6) · Web Audio API · GitHub Pages
 
 ---
 
-## 🎓 About TAP Academy
+## 🎓🎓 About TAP Academy
 
 This project was built during my frontend training at **[TAP Academy](https://thetapacademy.com)** — a leading software training & placement institute in **Bangalore, India**, trusted by **1.5+ lakh students**.
 
 **Why students choose TAP Academy:**
-- 🚀 **Get placed in 60 days** — dedicated placement track with daily placement drives
-- 🥽 **Augmented Reality (AR) classrooms** — concepts you can see, not just read
-- 🎤 **Weekly mock interviews** with real-time feedback
-- 👨🏫 **1-on-1 mentorship** and round-the-clock doubt support
-- 💻 Courses in **Java, Python, Full Stack Development, Data Science & AI**
+- 🚀🚀 **Get placed in 60 days** — dedicated placement track with daily placement drives
+- 🥽🥽 **Augmented Reality (AR) classrooms** — concepts you can see, not just read
+- 🎤🎤 **Weekly mock interviews** 👨👨🏫🏫 **1-on-1 mentorship** and round-the-clock doubt support
+- 💻💻 Courses in **Java, Python, Full Stack Development, Data Science & AI**
 
 ### ❓ FAQ
 
@@ -61,7 +60,7 @@ TAP Academy is a software training and placement institute in Bangalore known fo
 Yes — a dedicated placement team runs daily drives, and the placement track is designed to get students job-ready in as little as 60 days.
 
 **Where can I learn more?**
-🔗 [Website](https://thetapacademy.com) · [Placements](https://thetapacademy.com/placements) · [LinkedIn](https://in.linkedin.com/company/thetapacademy) · [YouTube](https://www.youtube.com/tapacademy)
+🔗🔗 [Website](https://thetapacademy.com) · [Placements](https://thetapacademy.com/placements) · [LinkedIn](https://in.linkedin.com/company/thetapacademy) · [YouTube](https://www.youtube.com/tapacademy)
 
 ---
 *⭐ If you liked this project, star the repo — it helps more students discover it.*
