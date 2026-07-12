@@ -1,66 +1,149 @@
-<div align="center">
 
-# Spectra RGB
+# ⌨️ Spectra RGB Product Landing Page
 
-### Click, customize, and feel the neon glow.
-
-**[ View the live experience → ](https://kalaiarasane.github.io/Product-Landing-Page/)**
+<p align="center">
+A fully responsive premium mechanical keyboard product landing page featuring interactive RGB lighting effects, switch customization, live pricing, checkout simulation, and immersive product showcases.
+</p>
 
 </div>
 
 ---
 
-## The page
-- **Hero** — Immersive neon glow background, bold heading, and launch-configurator CTA buttons.
-- **Features / specs** — Showcase of silent, tactile, and clicky switches with dynamic physical/audio attributes.
-- **Gallery** — An interactive 60% layout keyboard visualizer supporting Cyberpunk, Chalk Classic, and Carbon Orange themes.
-- **Reviews / Feedback** — Mock interactive order form showing checkout feedback with custom success Toast alerts.
-- **Price + Buy Now** — Confident single checkout card with quantity multiplier, live price calculations in Indian Rupees (₹), and a fully validated shipping address form.
-- **FAQ + Footer** — Custom FAQs regarding TAP Academy training and placement, along with author info.
+## 🌐 Live Demo
 
-## Screenshots
-![Spectra RGB Keyboard Showcase](images/spectra_keyboard_hero.jpg)
-
-## Design notes
-- **Product chosen**: Premium 60% Hot-swappable Mechanical Keyboard.
-- **References**: Inspired by premium customizable keyboard sites like [Keychron](https://www.keychron.com) and design inspiration search platforms like [Refero](https://refero.design) for dark mode neon-glowing aesthetics.
-- **Signature effect recreated**: An interactive RGB Backlight Wave controller (animating between Flowing Neon, Breathing Amber, Frozen Ice, and Matrix Green modes) and a Web Audio API Mechanical Click synthesizer that runs in the browser without static audio files.
-
-## Stack
-HTML5 · CSS3 · AI-assisted animations (Gemini 3.5 Flash) · GitHub Pages
-
-## 🤖🤖 AI usage · 📚📚 What I learned
-
-### AI Usage
-- **Antigravity AI (Gemini 3.5 Flash)** was used for brainstorming the structure, styling custom components, generating high-quality hero mockups, and streamlining standard boilerplate configurations.
-
-### What I Learned
-- **Web Audio API Frequency Synthesis**: Learned how to synthesize mechanical keypress sounds completely client-side. By chaining an `OscillatorNode` (using sine and triangle waves) to a `BiquadFilterNode` (for frequency filtering) and a `GainNode` (for volume decay over time), I was able to model distinct sound signatures for Red (smooth), Brown (tactile bump), and Blue (loud/crisp) switches.
-- **CSS Grid for Complex Layouts**: Gained hands-on experience structuring a realistic 60% keyboard layout with CSS Grid. Custom key widths (like `key-spacebar`, `key-w-1-5` for Tab, and `key-w-2-25` for Enter) were aligned precisely using CSS Custom Properties (`var(--key-size)`) to maintain scalability.
-- **Dynamic CSS Variable Manipulations**: Implemented real-time CSS variable updating in JavaScript, changing colors like `--rgb-primary` dynamically depending on the selected backlight profile or keycap theme.
+**GitHub Pages:** https://keyboardproduct.netlify.app/
 
 ---
 
-## 🎓🎓 About TAP Academy
+## 📸 Screenshots
 
-This project was built during my frontend training at **[TAP Academy](https://thetapacademy.com)** — a leading software training & placement institute in **Bangalore, India**, trusted by **1.5+ lakh students**.
+## 🖥️ Desktop View
 
-**Why students choose TAP Academy:**
-- 🚀🚀 **Get placed in 60 days** — dedicated placement track with daily placement drives
-- 🥽🥽 **Augmented Reality (AR) classrooms** — concepts you can see, not just read
-- 🎤🎤 **Weekly mock interviews** 👨👨🏫🏫 **1-on-1 mentorship** and round-the-clock doubt support
-- 💻💻 Courses in **Java, Python, Full Stack Development, Data Science & AI**
+<p align="center">
+<img width="1892" height="996" alt="Screenshot 2026-07-13 001542" src="https://github.com/user-attachments/assets/d64e6a6d-c024-4507-8141-db442a724d8e" />
 
-### ❓ FAQ
-
-**What is TAP Academy?**
-TAP Academy is a software training and placement institute in Bangalore known for its Full Stack Developer program, AR-enabled classrooms, mock interviews and real-time projects.
-
-**Does TAP Academy provide placement support?**
-Yes — a dedicated placement team runs daily drives, and the placement track is designed to get students job-ready in as little as 60 days.
-
-**Where can I learn more?**
-🔗🔗 [Website](https://thetapacademy.com) · [Placements](https://thetapacademy.com/placements) · [LinkedIn](https://in.linkedin.com/company/thetapacademy) · [YouTube](https://www.youtube.com/tapacademy)
+</p>
 
 ---
-*⭐ If you liked this project, star the repo — it helps more students discover it.*
+
+## 📱 Mobile View
+
+<p align="center">
+<img width="490" height="923" alt="Screenshot 2026-07-13 001604" src="https://github.com/user-attachments/assets/5bfbf260-5ce1-44b3-b11c-08947d4b0938" />
+
+</p>
+<div align="center">
+
+
+---
+
+## ✨ Features
+
+- Responsive UI
+- Interactive Hero section with animated neon RGB effects
+- Dynamic keyboard theme customization
+- RGB lighting mode controller with multiple animation presets
+- Mechanical switch selector (Red, Brown, Blue)
+- Live product price calculation with quantity selector
+- Interactive checkout and shipping form
+- Toast notifications for order confirmation
+- Customer reviews and feedback section
+- FAQ accordion
+- Cross-browser compatibility
+- Clean and modern design
+
+---
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3 (Flexbox & Grid)
+- JavaScript (ES6)
+- Web Audio API
+- CSS Variables
+- Responsive Design
+- Git & GitHub
+- AI-assisted development
+
+---
+
+## 🎨 Design References
+
+- Keychron – https://www.keychron.com/
+- Refero – https://refero.design/
+- Godly – https://godly.website/
+- Aceternity UI – https://ui.aceternity.com/
+
+---
+
+## 🤖 AI Tools Used
+
+This project was developed with AI assistance for:
+
+- UI layout ideas
+- Responsive component generation
+- RGB animation effects
+- JavaScript functionality
+- CSS optimization
+- Bug fixing
+- Documentation improvements
+
+---
+
+## 📚 What I Learned
+
+- Creating dynamic RGB lighting effects using CSS variables and JavaScript.
+- Implementing mechanical keyboard sound effects with the Web Audio API.
+- Building responsive product landing pages with interactive checkout functionality.
+
+---
+
+# 🚀 About TAP Academy
+
+TAP Academy is an industry-focused training institute that helps students become job-ready software engineers through hands-on learning, real-world projects, mock interviews, and placement preparation.
+
+### Why TAP Academy?
+
+- Placement-focused training
+- Real-world project development
+- AR-enabled classrooms
+- Daily coding practice
+- Mock interviews
+- Industry mentors
+- Resume building
+- Git & GitHub workflow
+- Frontend and Full Stack Development
+- Career guidance
+- Placement support within 60 days for eligible students
+
+Learn more:
+
+https://thetapacademy.com/
+
+---
+
+## 📥 Installation
+
+```bash
+git clone https://github.com/KalaiarasanE/Product-Landing-Page.git
+
+cd Product-Landing-Page
+
+open index.html
+```
+
+---
+
+## 👨‍💻 Author
+
+**Kalaiarasan E**
+
+- GitHub: https://github.com/KalaiarasanE
+- LinkedIn: https://www.linkedin.com/in/kalaiarasane
+- Portfolio: https://kalaiarasane.github.io/portfolio
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub.
