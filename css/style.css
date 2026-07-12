@@ -1,0 +1,639 @@
+/* ==========================================================================
+   Design System & Style Guide - Spectra RGB Keyboard Landing Page
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    /* Color Palette - Premium Cyber Dark default */
+    --bg-dark: #07080d;
+    --bg-surface: #0f111a;
+    --bg-surface-hover: #171a26;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #475569;
+    --border-color: #1e2238;
+    --border-hover: #313759;
+
+    /* RGB Glow Custom Colors (Manipulated via JS) */
+    --rgb-primary: #818cf8; /* Indigo default */
+    --rgb-secondary: #06b6d4; /* Cyan */
+    --rgb-glow-opacity: 0.15;
+    --rgb-glow: rgba(129, 140, 248, var(--rgb-glow-opacity));
+    --rgb-shadow: 0 0 25px rgba(129, 140, 248, 0.4);
+
+    --primary: #6366f1;
+    --primary-hover: #4f46e5;
+    
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 24px;
+    --radius-full: 9999px;
+
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Outfit', sans-serif;
+
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Resets */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.5px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* ==========================================================================
+   Layouts
+   ========================================================================== */
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* ==========================================================================
+   Header / Navigation
+   ========================================================================== */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background: rgba(7, 8, 13, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.nav-container {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-heading);
+}
+
+.brand-logo i {
+    color: var(--rgb-primary);
+    filter: drop-shadow(0 0 8px var(--rgb-primary));
+    transition: color var(--transition-fast);
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.nav-link {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    transition: color var(--transition-fast);
+}
+
+.nav-link:hover {
+    color: var(--text-primary);
+}
+
+/* ==========================================================================
+   Hero Section
+   ========================================================================== */
+.hero-section {
+    position: relative;
+    padding-top: 180px;
+    padding-bottom: 100px;
+    overflow: hidden;
+}
+
+.hero-glow {
+    position: absolute;
+    top: -10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, var(--rgb-glow) 0%, rgba(7,8,13,0) 70%);
+    z-index: 0;
+    pointer-events: none;
+    transition: background var(--transition-normal);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-tag {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--rgb-primary);
+    margin-bottom: 20px;
+    display: inline-block;
+    padding: 6px 14px;
+    background-color: var(--rgb-glow);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-full);
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    background: linear-gradient(135deg, var(--text-primary) 30%, var(--text-secondary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-desc {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 32px;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all var(--transition-fast);
+}
+
+.btn-primary {
+    background-color: var(--rgb-primary);
+    color: var(--bg-dark);
+    box-shadow: var(--rgb-shadow);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+.btn-outline {
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    background-color: rgba(255,255,255,0.02);
+}
+
+.btn-outline:hover {
+    background-color: var(--bg-surface-hover);
+    border-color: var(--border-hover);
+}
+
+/* ==========================================================================
+   Interactive Configurator Section
+   ========================================================================== */
+.config-layout {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 50px;
+    align-items: flex-start;
+    margin-top: 60px;
+}
+
+.visualizer-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 40px 30px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.visualizer-glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, var(--rgb-glow) 0%, rgba(15,17,26,0) 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Keyboard Frame Visualizer */
+.keyboard-chassis {
+    background-color: #1a1c29;
+    border: 6px solid #232738;
+    border-radius: var(--radius-md);
+    padding: 16px;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.8), 0 10px 30px rgba(0,0,0,0.9), var(--rgb-shadow);
+    width: 100%;
+    max-width: 720px;
+    z-index: 1;
+    position: relative;
+    transition: box-shadow var(--transition-normal);
+}
+
+/* 60% Layout CSS Grid */
+.keyboard-layout-grid {
+    display: grid;
+    grid-template-rows: repeat(5, 42px);
+    gap: 5px;
+    width: 100%;
+}
+
+.keyboard-row {
+    display: flex;
+    gap: 5px;
+    width: 100%;
+}
+
+/* Keycap Cap Visual */
+.key-cap {
+    height: 42px;
+    border-radius: 4px;
+    background-color: #272c3d;
+    border-top: 1px solid #3d455d;
+    border-bottom: 3px solid #141722;
+    color: #e2e8f0;
+    font-size: 0.75rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    transition: all var(--transition-fast);
+}
+
+/* RGB Backlight Underglow */
+.key-cap::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 4px;
+    background-color: var(--rgb-primary);
+    filter: blur(4px);
+    opacity: 0.7;
+    border-radius: 50%;
+    transition: background-color var(--transition-normal);
+}
+
+.key-cap:active, .key-cap.pressed {
+    transform: translateY(2px);
+    border-bottom-width: 1px;
+    border-top-color: transparent;
+}
+
+/* Key Sizes */
+.key-w-1-25 { flex-grow: 1.25; }
+.key-w-1-5 { flex-grow: 1.5; }
+.key-w-1-75 { flex-grow: 1.75; }
+.key-w-2-0 { flex-grow: 2.0; }
+.key-w-2-25 { flex-grow: 2.25; }
+.key-w-2-75 { flex-grow: 2.75; }
+.key-spacebar { flex-grow: 6.25; background-color: #2b3044; }
+
+/* Configurator Panels */
+.control-panel {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.control-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 12px;
+    margin-bottom: 8px;
+}
+
+/* RGB Select Buttons */
+.config-options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.config-btn-card {
+    background-color: var(--bg-dark);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transition: all var(--transition-fast);
+    text-align: left;
+}
+
+.config-btn-card:hover {
+    border-color: var(--border-hover);
+}
+
+.config-btn-card.active {
+    border-color: var(--rgb-primary);
+    background-color: var(--rgb-glow);
+}
+
+.indicator-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--rgb-primary);
+    box-shadow: 0 0 8px var(--rgb-primary);
+}
+
+/* ==========================================================================
+   Switch Audio Preview
+   ========================================================================== */
+.switch-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.switch-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 35px 30px;
+    text-align: center;
+    transition: all var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.switch-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--border-hover);
+}
+
+.switch-card.active {
+    border-color: var(--rgb-primary);
+}
+
+.switch-stem-graphic {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 24px auto;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border: 2px solid rgba(255,255,255,0.05);
+}
+
+.stem-red { background-color: #ef4444; box-shadow: 0 0 20px rgba(239,68,68,0.3); }
+.stem-brown { background-color: #b45309; box-shadow: 0 0 20px rgba(180,83,9,0.3); }
+.stem-blue { background-color: #3b82f6; box-shadow: 0 0 20px rgba(59,130,246,0.3); }
+
+.switch-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.switch-type-badge {
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 20px;
+    border: 1px solid var(--border-color);
+}
+
+.switch-specs-list {
+    margin-bottom: 30px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.switch-specs-list li {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ==========================================================================
+   Pricing & Checkout
+   ========================================================================== */
+.checkout-card {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+}
+
+.checkout-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.checkout-price-num {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+/* ==========================================================================
+   Toast Notification Styles
+   ========================================================================== */
+.toast-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 10000;
+}
+
+.toast {
+    min-width: 300px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--rgb-primary);
+    padding: 16px 20px;
+    border-radius: var(--radius-sm);
+    color: var(--text-primary);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    animation: toastIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+@keyframes toastIn {
+    from { transform: translateX(100px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* ==========================================================================
+   Technical specs Accordion
+   ========================================================================== */
+.accordion-wrapper {
+    max-width: 800px;
+    margin: 40px auto 0 auto;
+}
+
+.accordion-item {
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-surface);
+    border-radius: var(--radius-md);
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.accordion-trigger {
+    width: 100%;
+    padding: 22px 30px;
+    text-align: left;
+    font-weight: 700;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-primary);
+}
+
+.accordion-trigger i {
+    transition: transform var(--transition-fast);
+}
+
+.accordion-content {
+    padding: 0 30px 24px 30px;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    display: none;
+}
+
+.accordion-item.active .accordion-content {
+    display: block;
+}
+
+.accordion-item.active .accordion-trigger i {
+    transform: rotate(180deg);
+}
+
+/* ==========================================================================
+   Animation effects
+   ========================================================================== */
+/* Neon Wave backlighting */
+.keyboard-chassis.neon-wave .key-cap::after {
+    animation: waveEffect 3s infinite linear;
+}
+
+.keyboard-chassis.neon-wave {
+    animation: chassisGlowWave 3s infinite linear;
+}
+
+@keyframes waveEffect {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+}
+
+@keyframes chassisGlowWave {
+    0% { box-shadow: 0 10px 30px rgba(0,0,0,0.9), 0 0 25px rgba(129, 140, 248, 0.4); }
+    50% { box-shadow: 0 10px 30px rgba(0,0,0,0.9), 0 0 25px rgba(6, 182, 212, 0.4); }
+    100% { box-shadow: 0 10px 30px rgba(0,0,0,0.9), 0 0 25px rgba(129, 140, 248, 0.4); }
+}
+
+/* Breathing Amber backlight */
+.keyboard-chassis.breathing-amber .key-cap::after {
+    animation: breathingAmberEffect 2s infinite ease-in-out;
+}
+
+@keyframes breathingAmberEffect {
+    0%, 100% { opacity: 0.2; }
+    50% { opacity: 0.95; }
+}
+
+/* Matrix Digital Rain green backlight */
+.keyboard-chassis.matrix-green .key-cap::after {
+    animation: matrixEffect 1.5s infinite ease-in-out;
+}
+
+@keyframes matrixEffect {
+    0%, 100% { transform: translateX(-50%) scale(0.9); opacity: 0.4; }
+    50% { transform: translateX(-50%) scale(1.1); opacity: 0.9; }
+}

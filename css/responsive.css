@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Responsive Styles - Spectra RGB Keyboard Landing Page
+   ========================================================================== */
+
+/* 1024px & under (Tablets & Small laptops) */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 3.2rem;
+    }
+    
+    .config-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .switch-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* 768px & under (Tablets in portrait / Large mobiles) */
+@media (max-width: 768px) {
+    .site-header {
+        position: relative;
+    }
+    
+    .nav-links {
+        display: none; /* Keep it clean and single page focus */
+    }
+    
+    .hero-section {
+        padding-top: 80px;
+        padding-bottom: 60px;
+        text-align: center;
+    }
+    
+    .hero-title {
+        font-size: 2.6rem;
+    }
+    
+    .hero-desc {
+        font-size: 1.05rem;
+    }
+    
+    .section-padding {
+        padding: 60px 0;
+    }
+    
+    .switch-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .visualizer-card {
+        padding: 24px 16px;
+        overflow-x: auto; /* Allow side swiping for the keyboard visual on small screens */
+        justify-content: flex-start;
+    }
+    
+    .keyboard-chassis {
+        min-width: 600px; /* Prevent keycaps from squishing into unreadable widths */
+    }
+    
+    .checkout-card {
+        padding: 24px;
+    }
+}
+
+/* 480px & under (Mobile Portrait) */
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+    
+    .toast-container {
+        width: calc(100% - 40px);
+        left: 20px;
+        right: 20px;
+        bottom: 20px;
+    }
+    
+    .toast {
+        min-width: 100%;
+    }
+}
